@@ -1,0 +1,14 @@
+{
+  "itemGroup.aftermath": "AFTERMATH",
+  "item.aftermath.pistol": "Pistol",
+  "item.aftermath.smg": "Submachine Gun",
+  "item.aftermath.assault_rifle": "Assault Rifle",
+  "item.aftermath.shotgun": "Shotgun",
+  "item.aftermath.rifle": "Hunting Rifle",
+  "item.aftermath.ammo_9mm": "9mm Ammo",
+  "item.aftermath.ammo_556": "5.56 Ammo",
+  "item.aftermath.ammo_308": ".308 Ammo",
+  "item.aftermath.shotgun_shell": "Shotgun Shell",
+  "entity.aftermath.normal_zombie": "Infected",
+  "entity.aftermath.shadow_zombie": "Shadow Zombie"
+}
